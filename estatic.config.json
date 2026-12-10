@@ -1,0 +1,9 @@
+{
+  "name": "raylib",
+  "dependencies": {},
+  "native": {
+    "includeDirs": ["native"],
+    "cxxflags": ["-std=c++20"],
+    "pkgConfig": ["raylib"]
+  }
+}
