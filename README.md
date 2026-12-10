@@ -6,7 +6,7 @@ ventana, dibujo 2D, teclado y ratón (v0.1).
 ## Instalar
 
 ```sh
-etsc install https://github.com/realprosl/estatic-lib-raylib
+etsc install https://github.com/realprosl/estaric-lib-raylib
 ```
 
 Necesita raylib y `pkg-config` en el sistema: Arch `sudo pacman -S raylib pkgconf`;
